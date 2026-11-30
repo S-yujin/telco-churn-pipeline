@@ -1,0 +1,130 @@
+{
+  "sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+  "shape": [
+    7043,
+    21
+  ],
+  "train_size": 5634,
+  "test_size": 1409,
+  "target_counts": {
+    "0": 5174,
+    "1": 1869
+  },
+  "train_target": {
+    "0": 4139,
+    "1": 1495
+  },
+  "missing_counts": {
+    "customerID": 0,
+    "gender": 0,
+    "SeniorCitizen": 0,
+    "Partner": 0,
+    "Dependents": 0,
+    "tenure": 0,
+    "PhoneService": 0,
+    "MultipleLines": 0,
+    "InternetService": 0,
+    "OnlineSecurity": 0,
+    "OnlineBackup": 0,
+    "DeviceProtection": 0,
+    "TechSupport": 0,
+    "StreamingTV": 0,
+    "StreamingMovies": 0,
+    "Contract": 0,
+    "PaperlessBilling": 0,
+    "PaymentMethod": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 11,
+    "Churn": 0
+  },
+  "duplicates": 0,
+  "eda": {
+    "tenure": {
+      "median": 29.0,
+      "max": 72.0,
+      "lower": -60.0,
+      "upper": 124.0,
+      "outliers": 0
+    },
+    "MonthlyCharges": {
+      "median": 70.5,
+      "max": 118.75,
+      "lower": -45.84374999999999,
+      "upper": 171.50625,
+      "outliers": 0
+    },
+    "TotalCharges": {
+      "median": 1398.125,
+      "max": 8684.8,
+      "lower": -4739.731250000001,
+      "upper": 8985.618750000001,
+      "outliers": 0
+    }
+  },
+  "selected": {
+    "Exp-2": {
+      "Contract": 1055.4258248606573,
+      "tenure": 763.8901825832621,
+      "OnlineSecurity": 528.9662460985828,
+      "MonthlyPerService": 502.823242074455,
+      "TechSupport": 493.33498104044395,
+      "MonthlyCharges": 229.9038226790289,
+      "PaperlessBilling": 229.76109906619845,
+      "OnlineBackup": 224.89677065634814,
+      "TotalCharges": 221.20830251640558,
+      "DeviceProtection": 174.60619626429357
+    },
+    "Exp-3": {
+      "Contract_Month-to-month": 1114.2201937049333,
+      "OnlineSecurity_No": 767.8586447600916,
+      "tenure": 763.890182583262,
+      "TechSupport_No": 731.76835713636,
+      "InternetService_Fiber optic": 610.1999220658564,
+      "PaymentMethod_Electronic check": 595.4244905512516,
+      "Contract_Two year": 566.070664028231,
+      "MonthlyPerService": 502.82324207444475,
+      "OnlineBackup_No": 440.5063487264425,
+      "DeviceProtection_No": 371.4468872193705
+    }
+  },
+  "grid_search": {
+    "LR": {
+      "cv_auc": 0.8461466321983189,
+      "params": {
+        "model__C": 10,
+        "select__k": "all"
+      },
+      "accuracy": 0.801277501774308,
+      "precision": 0.646875,
+      "recall": 0.553475935828877,
+      "f1": 0.5965417867435159,
+      "roc_auc": 0.8408147975922913
+    },
+    "RF": {
+      "cv_auc": 0.8458305124667017,
+      "params": {
+        "model__max_depth": 8,
+        "model__min_samples_leaf": 4,
+        "select__k": "all"
+      },
+      "accuracy": 0.8019872249822569,
+      "precision": 0.6727272727272727,
+      "recall": 0.4946524064171123,
+      "f1": 0.5701078582434514,
+      "roc_auc": 0.8405745433878427
+    }
+  },
+  "churn_by_contract": {
+    "Month-to-month": 0.4274661508704062,
+    "One year": 0.11082693947144075,
+    "Two year": 0.02869757174392936
+  },
+  "missing_total_with_zero_tenure": 11,
+  "correlations": {
+    "tenure": -0.34559302219236665,
+    "MonthlyCharges": 0.19804038043104122,
+    "TotalCharges": -0.1948140483054259,
+    "SeniorCitizen": 0.14559935736985855,
+    "Churn": 1.0
+  }
+}
